@@ -29,10 +29,20 @@
     * Domain_id : get_or_create
     * Slug : generate unique slug
     * URL : link address
+    * Visitor_limit : to limit link visitors
     * Password : nullable (sample.com/{slug}/{password}) || (sample.com/slug?password=abcd) 
     * Expired_time : time to expire short link
 
- 
+* Visit Model
+   - descriptions : polymorphic
+    
+    * Visitable_id
+    * Visitable_type
+    * IP
+    * Browser
+    * user_agent
+    * platform
+    * device
 
 
   
